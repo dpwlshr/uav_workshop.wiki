@@ -23,3 +23,5 @@ This is a bullet points
 ```python
 print("Hello World")
 ```
+
+<img src="image.png" width="200" height="100">

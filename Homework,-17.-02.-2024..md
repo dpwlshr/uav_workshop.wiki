@@ -1,6 +1,6 @@
 # Questions and answers
 
-## What are some of the different names used to describe UAVs/UAS?
+## 1. What are some of the different names used to describe UAVs/UAS?
 * radio controlled vehicle
 * remotely piloted vehicle (RPV)
 * remote controlled vehicle
@@ -11,20 +11,20 @@
 * unmanned aerial vehicle (*UAV*)
 * unmanned aircraft system (*UAS*)
 
-## What are the different types and sizes of UAVs/UAS described in the lecture?
-### 1. Types
+## 2. What are the different types and sizes of UAVs/UAS described in the lecture?
+### 1) Types
 * Fixed Wing
 * VTOL (Vertical Take-off and Landing)
 * Hybrid
 * Aerostat
 
-### 2. Size
+### 2) Size
 * Large
 * Medium
 * Small
 * Micro
 
-## What are some of the key topics covered on the FAA drone certification test?
+## 3. What are some of the key topics covered on the FAA drone certification test?
 * FAA Drone Laws
 * National Airspace System (NAS)
 * Reading Sectional Charts
@@ -38,10 +38,10 @@
 * Effects of Drugs & Alcohol
 * Aeronautical Decision-Making
 
-## What are the differences between recreational and non-recreational/commercial drone operations in terms of pilot requirements?
+## 4. What are the differences between recreational and non-recreational/commercial drone operations in terms of pilot requirements?
 ![image](https://github.com/dpwlshr/uav_workshop/assets/160056494/dfe42f0a-8b24-4dbc-8d36-d8279984a317)
 
-## Explore the Drone/UAV regulations in Korea, specifically in regions where you are residing?
+## 5. Explore the Drone/UAV regulations in Korea, specifically in regions where you are residing?
 * Do not fly at night.
 * Do not fly where there is low visibility or yellow dust.
 * Do not fly beyond your line of sight.
